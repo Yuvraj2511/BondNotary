@@ -1,4 +1,4 @@
-**Submission Header:** Problem 1 - High-Precision Bond Pricing Engine | **Candidate Name:** Yuvraj Singh | **Institution & Roll Identifier:** VIT | 23BCE0376 | **GitHub Repository Link:** https://github.com/Yuvraj2511/BondNotary | **Target Commit Hash:** 553819433ec3095113d28831cfd0a4825407f410
+**Submission Header:** Problem 1 - High-Precision Bond Pricing Engine | **Candidate Name:** Yuvraj Singh | **Institution & Roll Identifier:** VIT | 23BCE0376 | **GitHub Repository Link:** https://github.com/Yuvraj2511/BondNotary | **Target Commit Hash:** 437919a9c1ba5eb04d2f89a523b175cb65d09446
 
 ## 1. Problem Definition
 Institutional bond pricing fails when IEEE-754 `float` arithmetic introduces rounding drift across multi-period cash-flow summations, day-count fractions, and iterative yield solvers—causing identical term sheets to diverge across workers or audits. **BondNotary** eliminates float drift using a deterministic fixed-point `decimal.Decimal` engine paired with a tamper-evident `SHA-256` receipt and batch Merkle root so anyone can independently re-verify every quote.
